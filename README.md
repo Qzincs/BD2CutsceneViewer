@@ -1,30 +1,46 @@
 # BD2 Cutscene Viewer
 
-A BepInEx plugin that adds a searchable cutscene viewer to Brown Dust 2.
+**简体中文** | [English](./README.en.md)
 
-## Installation
+一个可在《棕色尘埃 2》中搜索服装并播放对应过场动画的 BepInEx 插件。
 
-1. Download [BepInEx 5.4.22 (x64)](https://github.com/BepInEx/BepInEx/releases/download/v5.4.22/BepInEx_x64_5.4.22.0.zip) and extract it into the game directory containing `BrownDust II.exe`.
-2. Download the plugin ZIP from the [Releases](../../releases) page and extract it into the same game directory.
-3. Start the game.
+## 安装
 
-## Usage
+1. 下载 [BepInEx 5.4.22（x64）](https://github.com/BepInEx/BepInEx/releases/download/v5.4.22/BepInEx_x64_5.4.22.0.zip)，解压到 `BrownDust II.exe` 所在的游戏目录。
+2. 从 [Release](https://github.com/Qzincs/BD2CutsceneViewer/releases) 下载最新的插件 ZIP 包，解压到同一个游戏目录。
+3. 启动游戏。
 
-1. Press `F8` in game to open the cutscene menu.
-2. Search by character name, costume name, or ID.
-3. Click **Open** next to a costume to view its cutscene.
-4. Press `F8` again to close the menu.
+## 使用
 
-You can also enter a costume ID manually and click **Open**.
+1. 在游戏中按 `F9` 打开过场动画菜单。
+2. 在搜索框输入角色名、服装名或服装 ID。
+3. 点击服装旁的 **Open** 播放对应的过场动画。
+4. 菜单打开时，再按一次 `F9` 即可关闭。
 
-## Uninstallation
+## 更新
 
-Delete this directory:
+当游戏更新后，插件可能需要更新才能正常使用。
+
+Release 名称会标记游戏更新的日期，如 `release-261119` 对应游戏 2026年 11 月 19 日的更新。
+
+下载最新的插件 ZIP 包，解压覆盖原有文件即可完成更新。
+
+## 卸载
+
+从游戏目录中删除以下插件文件夹。
 
 ```text
 BepInEx/plugins/BD2CutsceneViewer
 ```
 
-## Disclaimer
+## 从源码构建
 
-This is an unofficial third-party plugin; use it at your own risk.
+在 `BD2CutsceneViewer.csproj` 同目录下创建 `Game.Local.props`，将 `GameDir` 设为 `BrownDust II.exe` 所在的目录。
+
+```xml
+<Project>
+  <PropertyGroup>
+    <GameDir>D:\Games\Brown Dust 2</GameDir>
+  </PropertyGroup>
+</Project>
+```

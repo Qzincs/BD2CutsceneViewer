@@ -1,0 +1,877 @@
+[
+  {
+    "id": 101,
+    "charName": "拉德尔",
+    "costumeName": "草药猎人"
+  },
+  {
+    "id": 103,
+    "charName": "拉德尔",
+    "costumeName": "霍尔蒙克斯"
+  },
+  {
+    "id": 201,
+    "charName": "悠丝缇亚",
+    "costumeName": "血骑士"
+  },
+  {
+    "id": 202,
+    "charName": "悠丝缇亚",
+    "costumeName": "皎洁死神"
+  },
+  {
+    "id": 203,
+    "charName": "悠丝缇亚",
+    "costumeName": "血之贪食者"
+  },
+  {
+    "id": 204,
+    "charName": "悠丝缇亚",
+    "costumeName": "剑道社"
+  },
+  {
+    "id": 206,
+    "charName": "悠丝缇亚",
+    "costumeName": "泳池派对"
+  },
+  {
+    "id": 296,
+    "charName": "悠丝缇亚",
+    "costumeName": "仲夏之梦"
+  },
+  {
+    "id": 301,
+    "charName": "莎赫拉查德",
+    "costumeName": "苍蓝魔女"
+  },
+  {
+    "id": 303,
+    "charName": "莎赫拉查德",
+    "costumeName": "魔法学校教授"
+  },
+  {
+    "id": 304,
+    "charName": "莎赫拉查德",
+    "costumeName": "代号S"
+  },
+  {
+    "id": 306,
+    "charName": "莎赫拉查德",
+    "costumeName": "泳池派对"
+  },
+  {
+    "id": 396,
+    "charName": "莎赫拉查德",
+    "costumeName": "从容的王牌"
+  },
+  {
+    "id": 401,
+    "charName": "格雷",
+    "costumeName": "迷雾神射手"
+  },
+  {
+    "id": 501,
+    "charName": "鲁",
+    "costumeName": "白色猫咪"
+  },
+  {
+    "id": 502,
+    "charName": "鲁",
+    "costumeName": "小红帽"
+  },
+  {
+    "id": 504,
+    "charName": "鲁",
+    "costumeName": "自然之爪"
+  },
+  {
+    "id": 506,
+    "charName": "鲁",
+    "costumeName": "流浪猫"
+  },
+  {
+    "id": 604,
+    "charName": "奥尔施塔因",
+    "costumeName": "青云道士"
+  },
+  {
+    "id": 701,
+    "charName": "伊柯利普斯",
+    "costumeName": "空间魔女"
+  },
+  {
+    "id": 706,
+    "charName": "伊柯利普斯",
+    "costumeName": "恶梦兔女郎"
+  },
+  {
+    "id": 707,
+    "charName": "伊柯利普斯",
+    "costumeName": "海滨度假"
+  },
+  {
+    "id": 708,
+    "charName": "伊柯利普斯",
+    "costumeName": "梦中的新娘"
+  },
+  {
+    "id": 801,
+    "charName": "露比雅",
+    "costumeName": "沙漠之刺"
+  },
+  {
+    "id": 804,
+    "charName": "露比雅",
+    "costumeName": "大海女帝"
+  },
+  {
+    "id": 806,
+    "charName": "露比雅",
+    "costumeName": "女仆代号C"
+  },
+  {
+    "id": 807,
+    "charName": "露比雅",
+    "costumeName": "女仆比基尼"
+  },
+  {
+    "id": 1001,
+    "charName": "席比雅",
+    "costumeName": "沙漠之花"
+  },
+  {
+    "id": 1002,
+    "charName": "席比雅",
+    "costumeName": "剑后"
+  },
+  {
+    "id": 1004,
+    "charName": "席比雅",
+    "costumeName": "海军队长"
+  },
+  {
+    "id": 1006,
+    "charName": "席比雅",
+    "costumeName": "比基尼特工"
+  },
+  {
+    "id": 1092,
+    "charName": "席比雅",
+    "costumeName": "红莲"
+  },
+  {
+    "id": 1101,
+    "charName": "泰瑞丝",
+    "costumeName": "毁灭天使"
+  },
+  {
+    "id": 1106,
+    "charName": "泰瑞丝",
+    "costumeName": "保健部"
+  },
+  {
+    "id": 1107,
+    "charName": "泰瑞丝",
+    "costumeName": "海滨天使"
+  },
+  {
+    "id": 1197,
+    "charName": "泰瑞丝",
+    "costumeName": "奶牛比基尼"
+  },
+  {
+    "id": 1201,
+    "charName": "莉亚特里斯",
+    "costumeName": "罗戴夫之星"
+  },
+  {
+    "id": 1206,
+    "charName": "莉亚特里斯",
+    "costumeName": "霓虹跟踪狂"
+  },
+  {
+    "id": 1207,
+    "charName": "莉亚特里斯",
+    "costumeName": "女仆代号R"
+  },
+  {
+    "id": 1297,
+    "charName": "莉亚特里斯",
+    "costumeName": "甜蜜的诱惑"
+  },
+  {
+    "id": 2401,
+    "charName": "黛安娜",
+    "costumeName": "未知探究者"
+  },
+  {
+    "id": 2403,
+    "charName": "黛安娜",
+    "costumeName": "魔法匠心"
+  },
+  {
+    "id": 2406,
+    "charName": "黛安娜",
+    "costumeName": "反乌托邦"
+  },
+  {
+    "id": 3101,
+    "charName": "厄尔比斯",
+    "costumeName": "救赎之手"
+  },
+  {
+    "id": 3201,
+    "charName": "罗安",
+    "costumeName": "最后的希望"
+  },
+  {
+    "id": 3202,
+    "charName": "罗安",
+    "costumeName": "田径社社员"
+  },
+  {
+    "id": 3203,
+    "charName": "罗安",
+    "costumeName": "名人兔女郎"
+  },
+  {
+    "id": 3301,
+    "charName": "内布利斯",
+    "costumeName": "迷宫的门卫"
+  },
+  {
+    "id": 3302,
+    "charName": "内布利斯",
+    "costumeName": "松散的救生员"
+  },
+  {
+    "id": 3303,
+    "charName": "内布利斯",
+    "costumeName": "新进员工"
+  },
+  {
+    "id": 3392,
+    "charName": "内布利斯",
+    "costumeName": "幸运比基尼"
+  },
+  {
+    "id": 3401,
+    "charName": "墨菲亚",
+    "costumeName": "海滨度假"
+  },
+  {
+    "id": 3402,
+    "charName": "墨菲亚",
+    "costumeName": "白日梦兔女郎"
+  },
+  {
+    "id": 3403,
+    "charName": "墨菲亚",
+    "costumeName": "使徒"
+  },
+  {
+    "id": 3501,
+    "charName": "神圣悠丝缇亚",
+    "costumeName": "找回的命运"
+  },
+  {
+    "id": 3601,
+    "charName": "奥利维耶",
+    "costumeName": "信实之翼"
+  },
+  {
+    "id": 3602,
+    "charName": "奥利维耶",
+    "costumeName": "使徒"
+  },
+  {
+    "id": 3603,
+    "charName": "奥利维耶",
+    "costumeName": "堕落之翼"
+  },
+  {
+    "id": 3604,
+    "charName": "奥利维耶",
+    "costumeName": "传奇退役"
+  },
+  {
+    "id": 3701,
+    "charName": "布莱德",
+    "costumeName": "使徒"
+  },
+  {
+    "id": 3702,
+    "charName": "布莱德",
+    "costumeName": "温泉剑客"
+  },
+  {
+    "id": 3703,
+    "charName": "布莱德",
+    "costumeName": "小公主"
+  },
+  {
+    "id": 3793,
+    "charName": "布莱德",
+    "costumeName": "薄梦阑珊"
+  },
+  {
+    "id": 3801,
+    "charName": "黎维塔",
+    "costumeName": "暗黑圣女"
+  },
+  {
+    "id": 3802,
+    "charName": "黎维塔",
+    "costumeName": "温泉管理员"
+  },
+  {
+    "id": 3803,
+    "charName": "黎维塔",
+    "costumeName": "奇迹玫瑰"
+  },
+  {
+    "id": 3892,
+    "charName": "黎维塔",
+    "costumeName": "享乐主义者"
+  },
+  {
+    "id": 3901,
+    "charName": "索尼娅",
+    "costumeName": "潜藏的梦"
+  },
+  {
+    "id": 3902,
+    "charName": "索尼娅",
+    "costumeName": "卖南瓜的少女"
+  },
+  {
+    "id": 4001,
+    "charName": "达丽安",
+    "costumeName": "启示之梦"
+  },
+  {
+    "id": 4002,
+    "charName": "达丽安",
+    "costumeName": "半糖余韵兔女郎"
+  },
+  {
+    "id": 4091,
+    "charName": "达丽安",
+    "costumeName": "启蒙信使"
+  },
+  {
+    "id": 4101,
+    "charName": "提尔",
+    "costumeName": "星光守护者"
+  },
+  {
+    "id": 4102,
+    "charName": "提尔",
+    "costumeName": "澄心无邪兔女郎"
+  },
+  {
+    "id": 4192,
+    "charName": "提尔",
+    "costumeName": "笨拙小狼"
+  },
+  {
+    "id": 4201,
+    "charName": "帕莱特",
+    "costumeName": "惊悚之梦"
+  },
+  {
+    "id": 4202,
+    "charName": "帕莱特",
+    "costumeName": "奇迹紫罗兰"
+  },
+  {
+    "id": 4301,
+    "charName": "内肯达莉亚",
+    "costumeName": "神枪手"
+  },
+  {
+    "id": 4302,
+    "charName": "内肯达莉亚",
+    "costumeName": "白缕轻缠木乃伊"
+  },
+  {
+    "id": 20001,
+    "charName": "艾莉丝",
+    "costumeName": "受祝福的冒险家"
+  },
+  {
+    "id": 20002,
+    "charName": "艾莉丝",
+    "costumeName": "只属于你的猫咪"
+  },
+  {
+    "id": 20101,
+    "charName": "洛琪希",
+    "costumeName": "受尊敬的师傅"
+  },
+  {
+    "id": 20102,
+    "charName": "洛琪希",
+    "costumeName": "泄露的欲望"
+  },
+  {
+    "id": 20201,
+    "charName": "咏",
+    "costumeName": "温和的破坏者"
+  },
+  {
+    "id": 20301,
+    "charName": "夜樱",
+    "costumeName": "信念之拳"
+  },
+  {
+    "id": 20401,
+    "charName": "雪泉",
+    "costumeName": "雪花之舞"
+  },
+  {
+    "id": 20501,
+    "charName": "日影",
+    "costumeName": "和蔼的无情"
+  },
+  {
+    "id": 20601,
+    "charName": "哥布林杀手",
+    "costumeName": "小鬼杀手"
+  },
+  {
+    "id": 20701,
+    "charName": "女神官",
+    "costumeName": "地母神的祭司"
+  },
+  {
+    "id": 20801,
+    "charName": "妖精弓手",
+    "costumeName": "星风之女"
+  },
+  {
+    "id": 20901,
+    "charName": "剑之圣女",
+    "costumeName": "至高神的大主教"
+  },
+  {
+    "id": 21001,
+    "charName": "斑鸠",
+    "costumeName": "纯净之焰"
+  },
+  {
+    "id": 21101,
+    "charName": "羽前京香",
+    "costumeName": "无穷之锁"
+  },
+  {
+    "id": 21201,
+    "charName": "出云天花",
+    "costumeName": "天御鸟命"
+  },
+  {
+    "id": 21291,
+    "charName": "出云天花",
+    "costumeName": "特别外出"
+  },
+  {
+    "id": 21301,
+    "charName": "山城恋",
+    "costumeName": "无限宇宙之全一"
+  },
+  {
+    "id": 21391,
+    "charName": "山城恋",
+    "costumeName": "关系逆转"
+  },
+  {
+    "id": 60402,
+    "charName": "西利亚",
+    "costumeName": "大魔女后裔"
+  },
+  {
+    "id": 60403,
+    "charName": "西利亚",
+    "costumeName": "化妆舞会兔女郎"
+  },
+  {
+    "id": 60501,
+    "charName": "安娜塔西亚",
+    "costumeName": "和善女仆"
+  },
+  {
+    "id": 60502,
+    "charName": "安娜塔西亚",
+    "costumeName": "热火涂鸦"
+  },
+  {
+    "id": 60601,
+    "charName": "莱克莉斯",
+    "costumeName": "杀人娃娃"
+  },
+  {
+    "id": 60602,
+    "charName": "莱克莉斯",
+    "costumeName": "机械人女王"
+  },
+  {
+    "id": 60701,
+    "charName": "拉菲娜",
+    "costumeName": "钢铁引擎"
+  },
+  {
+    "id": 60702,
+    "charName": "拉菲娜",
+    "costumeName": "代号A"
+  },
+  {
+    "id": 60706,
+    "charName": "拉菲娜",
+    "costumeName": "游戏社"
+  },
+  {
+    "id": 60801,
+    "charName": "爱丽洁",
+    "costumeName": "可爱小姐"
+  },
+  {
+    "id": 60802,
+    "charName": "爱丽洁",
+    "costumeName": "代号O"
+  },
+  {
+    "id": 60804,
+    "charName": "爱丽洁",
+    "costumeName": "稚心佳人"
+  },
+  {
+    "id": 61001,
+    "charName": "海伦娜",
+    "costumeName": "顶尖偶像"
+  },
+  {
+    "id": 61002,
+    "charName": "海伦娜",
+    "costumeName": "B级偶像"
+  },
+  {
+    "id": 61003,
+    "charName": "海伦娜",
+    "costumeName": "客栈晴晖"
+  },
+  {
+    "id": 61092,
+    "charName": "海伦娜",
+    "costumeName": "新星"
+  },
+  {
+    "id": 61101,
+    "charName": "艾尼尔",
+    "costumeName": "穿透魔弓"
+  },
+  {
+    "id": 61102,
+    "charName": "艾尼尔",
+    "costumeName": "B级偶像"
+  },
+  {
+    "id": 61103,
+    "charName": "艾尼尔",
+    "costumeName": "夜色流影兔女郎"
+  },
+  {
+    "id": 61302,
+    "charName": "达非",
+    "costumeName": "明月"
+  },
+  {
+    "id": 61305,
+    "charName": "达非",
+    "costumeName": "暑假"
+  },
+  {
+    "id": 61306,
+    "charName": "达非",
+    "costumeName": "机智恋人"
+  },
+  {
+    "id": 61392,
+    "charName": "达非",
+    "costumeName": "蝶梦"
+  },
+  {
+    "id": 61402,
+    "charName": "杰尼斯",
+    "costumeName": "罗宾汉"
+  },
+  {
+    "id": 61404,
+    "charName": "杰尼斯",
+    "costumeName": "水上守护者"
+  },
+  {
+    "id": 61492,
+    "charName": "杰尼斯",
+    "costumeName": "神秘面纱兔女郎"
+  },
+  {
+    "id": 65102,
+    "charName": "尤里",
+    "costumeName": "白雷"
+  },
+  {
+    "id": 65103,
+    "charName": "尤里",
+    "costumeName": "回归偶像"
+  },
+  {
+    "id": 65193,
+    "charName": "尤里",
+    "costumeName": "永远的吉祥物"
+  },
+  {
+    "id": 65802,
+    "charName": "纳罗达斯",
+    "costumeName": "无名道士"
+  },
+  {
+    "id": 66401,
+    "charName": "安洁莉卡",
+    "costumeName": "堕落之星"
+  },
+  {
+    "id": 66402,
+    "charName": "安洁莉卡",
+    "costumeName": "泳池派对"
+  },
+  {
+    "id": 66403,
+    "charName": "安洁莉卡",
+    "costumeName": "霓虹救星"
+  },
+  {
+    "id": 66801,
+    "charName": "芮彼泰雅",
+    "costumeName": "贪婪之星"
+  },
+  {
+    "id": 66802,
+    "charName": "芮彼泰雅",
+    "costumeName": "纯白祝福"
+  },
+  {
+    "id": 66803,
+    "charName": "芮彼泰雅",
+    "costumeName": "水上精灵"
+  },
+  {
+    "id": 66902,
+    "charName": "克蕾西亚",
+    "costumeName": "爱丽丝"
+  },
+  {
+    "id": 66906,
+    "charName": "克蕾西亚",
+    "costumeName": "纪律部"
+  },
+  {
+    "id": 66907,
+    "charName": "克蕾西亚",
+    "costumeName": "天守传人"
+  },
+  {
+    "id": 67002,
+    "charName": "班塔纳",
+    "costumeName": "白雪公主"
+  },
+  {
+    "id": 67003,
+    "charName": "班塔纳",
+    "costumeName": "回归偶像"
+  },
+  {
+    "id": 67004,
+    "charName": "班塔纳",
+    "costumeName": "温泉修行者"
+  },
+  {
+    "id": 67101,
+    "charName": "格兰希特",
+    "costumeName": "虚无之星"
+  },
+  {
+    "id": 67102,
+    "charName": "格兰希特",
+    "costumeName": "回归偶像"
+  },
+  {
+    "id": 67103,
+    "charName": "格兰希特",
+    "costumeName": "恶作剧幽灵"
+  },
+  {
+    "id": 67104,
+    "charName": "格兰希特",
+    "costumeName": "战地医疗兵"
+  },
+  {
+    "id": 67201,
+    "charName": "贝那卡",
+    "costumeName": "DJ"
+  },
+  {
+    "id": 67202,
+    "charName": "贝那卡",
+    "costumeName": "风之舞姬"
+  },
+  {
+    "id": 67203,
+    "charName": "贝那卡",
+    "costumeName": "折桂之姿"
+  },
+  {
+    "id": 67301,
+    "charName": "莱维亚",
+    "costumeName": "田径社社长"
+  },
+  {
+    "id": 67302,
+    "charName": "莱维亚",
+    "costumeName": "猜忌之夜"
+  },
+  {
+    "id": 67303,
+    "charName": "莱维亚",
+    "costumeName": "过热"
+  },
+  {
+    "id": 67401,
+    "charName": "米卡艾拉",
+    "costumeName": "海滨正义"
+  },
+  {
+    "id": 67402,
+    "charName": "米卡艾拉",
+    "costumeName": "签名女王"
+  },
+  {
+    "id": 67403,
+    "charName": "米卡艾拉",
+    "costumeName": "神圣者"
+  },
+  {
+    "id": 67491,
+    "charName": "米卡艾拉",
+    "costumeName": "真意解放"
+  },
+  {
+    "id": 67502,
+    "charName": "卢班希亚",
+    "costumeName": "印鉴掠夺者"
+  },
+  {
+    "id": 67503,
+    "charName": "卢班希亚",
+    "costumeName": "野犬"
+  },
+  {
+    "id": 67504,
+    "charName": "卢班希亚",
+    "costumeName": "海洋先锋"
+  },
+  {
+    "id": 67601,
+    "charName": "威廉明娜",
+    "costumeName": "钢铁君主"
+  },
+  {
+    "id": 67603,
+    "charName": "威廉明娜",
+    "costumeName": "水上乐园女王"
+  },
+  {
+    "id": 67604,
+    "charName": "威廉明娜",
+    "costumeName": "银雪凝光女王"
+  },
+  {
+    "id": 67701,
+    "charName": "葛拉娜德",
+    "costumeName": "净化巫女"
+  },
+  {
+    "id": 67702,
+    "charName": "葛拉娜德",
+    "costumeName": "葛洛堤的女王"
+  },
+  {
+    "id": 67801,
+    "charName": "马莫尼勒",
+    "costumeName": "玄夜"
+  },
+  {
+    "id": 67803,
+    "charName": "马莫尼勒",
+    "costumeName": "奇迹海洋"
+  },
+  {
+    "id": 67901,
+    "charName": "阿奇拉",
+    "costumeName": "战场猛兽"
+  },
+  {
+    "id": 67902,
+    "charName": "阿奇拉",
+    "costumeName": "被封印的欲望"
+  },
+  {
+    "id": 68001,
+    "charName": "斐杰",
+    "costumeName": "叛夜"
+  },
+  {
+    "id": 100501,
+    "charName": "威格",
+    "costumeName": "炸弹狂"
+  },
+  {
+    "id": 101101,
+    "charName": "赛尔",
+    "costumeName": "恶魔之女"
+  },
+  {
+    "id": 101102,
+    "charName": "赛尔",
+    "costumeName": "B级偶像"
+  },
+  {
+    "id": 101103,
+    "charName": "赛尔",
+    "costumeName": "新进员工"
+  },
+  {
+    "id": 101601,
+    "charName": "西利亚",
+    "costumeName": "诅咒之星"
+  },
+  {
+    "id": 103201,
+    "charName": "卡森",
+    "costumeName": "佣兵骑士"
+  },
+  {
+    "id": 103301,
+    "charName": "黎迪雅",
+    "costumeName": "见习枪兵"
+  },
+  {
+    "id": 103401,
+    "charName": "莉兹内",
+    "costumeName": "小猎人"
+  },
+  {
+    "id": 103501,
+    "charName": "比阿特丽丝",
+    "costumeName": "部族大战士"
+  }
+]
