@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace BD2CutsceneViewer
 {
-    [BepInPlugin("qzink.bd2.cutsceneviewer", "BD2 Cutscene Viewer", "1.0.0")]
+    [BepInPlugin("qzink.bd2.cutsceneviewer", "BD2 Cutscene Viewer", "1.1.0")]
     public class Plugin : BaseUnityPlugin
     {
         private void Awake()
@@ -17,9 +17,9 @@ namespace BD2CutsceneViewer
             host.hideFlags = HideFlags.HideAndDontSave;
             var menu = host.AddComponent<CutsceneMenu>();
 
-            bool isCompatible = GameCompatibility.Check();
-            menu.Initialize(hotkey, costumeId, debug, isCompatible, Logger);
-            if (!isCompatible)
+            var bridge = GameCompatibility.Bind(Logger);
+            menu.Initialize(hotkey, costumeId, debug, bridge, Logger);
+            if (bridge == null)
                 Logger.LogWarning(GameCompatibility.IncompatibleVersionMessage);
             else
                 Logger.LogInfo("BD2 Cutscene Viewer plugin successfully loaded.");

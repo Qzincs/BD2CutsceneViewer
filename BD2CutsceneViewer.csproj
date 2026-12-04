@@ -3,6 +3,7 @@
   <PropertyGroup>
     <AssemblyName>BD2CutsceneViewer</AssemblyName>
     <TargetFramework>net472</TargetFramework>
+    <Version>1.1.0</Version>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="BepInEx">
@@ -33,12 +34,28 @@
       <HintPath>$(GameDir)\BrownDust II_Data\Managed\UnityEngine.UIModule.dll</HintPath>
       <Private>false</Private>
     </Reference>
+    <Reference Include="FMODUnity">
+      <HintPath>$(GameDir)\BrownDust II_Data\Managed\FMODUnity.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.DirectorModule">
+      <HintPath>$(GameDir)\BrownDust II_Data\Managed\UnityEngine.DirectorModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="spine-unity">
+      <HintPath>$(GameDir)\BrownDust II_Data\Managed\spine-unity.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="spine-csharp">
+      <HintPath>$(GameDir)\BrownDust II_Data\Managed\spine-csharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
     <Reference Include="Newtonsoft.Json">
       <HintPath>$(GameDir)\BrownDust II_Data\Managed\Newtonsoft.Json.dll</HintPath>
       <Private>false</Private>
     </Reference>
-    <Reference Include="Assembly-CSharp">
-      <HintPath>$(GameDir)\BrownDust II_Data\Managed\Assembly-CSharp.dll</HintPath>
+    <Reference Include="Mono.Cecil">
+      <HintPath>$(GameDir)\BepInEx\core\Mono.Cecil.dll</HintPath>
       <Private>false</Private>
     </Reference>
     <None Update="cutscene_costumes.json" CopyToOutputDirectory="PreserveNewest" />

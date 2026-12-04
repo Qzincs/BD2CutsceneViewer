@@ -275,6 +275,11 @@
     "costumeName": "找回的命运"
   },
   {
+    "id": 3502,
+    "charName": "神圣悠丝缇亚",
+    "costumeName": "纯白圣诞"
+  },
+  {
     "id": 3601,
     "charName": "奥利维耶",
     "costumeName": "信实之翼"
@@ -293,6 +298,11 @@
     "id": 3604,
     "charName": "奥利维耶",
     "costumeName": "传奇退役"
+  },
+  {
+    "id": 3694,
+    "charName": "奥利维耶",
+    "costumeName": "魔法冬日"
   },
   {
     "id": 3701,
@@ -780,6 +790,11 @@
     "costumeName": "海洋先锋"
   },
   {
+    "id": 67592,
+    "charName": "卢班希亚",
+    "costumeName": "逾矩圣诞"
+  },
+  {
     "id": 67601,
     "charName": "威廉明娜",
     "costumeName": "钢铁君主"
@@ -813,6 +828,11 @@
     "id": 67803,
     "charName": "马莫尼勒",
     "costumeName": "奇迹海洋"
+  },
+  {
+    "id": 67804,
+    "charName": "马莫尼勒",
+    "costumeName": "奇迹圣诞"
   },
   {
     "id": 67901,
