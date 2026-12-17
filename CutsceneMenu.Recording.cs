@@ -60,12 +60,12 @@ namespace BD2CutsceneViewer
                     finished.Completion.GetAwaiter().GetResult();
                     if (recordingError == null)
                         logger.LogInfo($"Recording saved: {finished.OutputPath} ({finished.AudioSummary})");
-                    recordingNotice = recordingError ?? $"Recording saved to:\n{finished.OutputPath}";
+                    recordingNotice = recordingError ?? $"录像已保存至\n{finished.OutputPath}";
                 }
                 catch (Exception ex)
                 {
                     logger.LogError(ex);
-                    recordingNotice = recordingError ?? WithLogPath(ex.Message);
+                    recordingNotice = recordingError ?? WithLogPath($"保存录像失败：{ex.Message}");
                 }
                 isMenuVisible = true;
                 UpdateInputBlocker();
@@ -100,7 +100,7 @@ namespace BD2CutsceneViewer
                 {
                     if (Time.realtimeSinceStartup >= deadline)
                     {
-                        RecordingFailed(new TimeoutException("The previous cutscene did not close."));
+                        RecordingFailed(new TimeoutException("等待上一个技能动画窗口关闭超时。"));
                         yield break;
                     }
                     yield return null;
@@ -117,7 +117,7 @@ namespace BD2CutsceneViewer
                     waitingForViewer = false;
                     try
                     {
-                        if (!viewer) throw new InvalidOperationException("The game returned no cutscene viewer.");
+                        if (!viewer) throw new InvalidOperationException("游戏未返回技能动画播放器。");
                         captureTexture = new Texture2D(Screen.width, Screen.height, TextureFormat.RGB24, false);
                         recording = new VideoRecording(RecordingDirectory, id, Screen.width, Screen.height);
                         recordedPlayback = new RecordingPlayback(viewer, logger);
@@ -184,7 +184,7 @@ namespace BD2CutsceneViewer
         {
             logger.LogError($"Recording failed: {ex}");
             waitingForViewer = false;
-            recordingError = WithLogPath($"Recording failed: {ex.GetBaseException().Message}");
+            recordingError = WithLogPath($"录制失败：{ex.GetBaseException().Message}");
             if (recording != null)
                 recording.Stop(true);
             else

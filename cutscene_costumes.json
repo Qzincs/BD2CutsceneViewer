@@ -395,6 +395,11 @@
     "costumeName": "奇迹紫罗兰"
   },
   {
+    "id": 4292,
+    "charName": "帕莱特",
+    "costumeName": "奇迹馈赠"
+  },
+  {
     "id": 4301,
     "charName": "内肯达莉亚",
     "costumeName": "神枪手"
@@ -848,6 +853,16 @@
     "id": 68001,
     "charName": "斐杰",
     "costumeName": "叛夜"
+  },
+  {
+    "id": 68002,
+    "charName": "斐杰",
+    "costumeName": "禁忌圣诞"
+  },
+  {
+    "id": 68092,
+    "charName": "斐杰",
+    "costumeName": "王牌猎人"
   },
   {
     "id": 100501,

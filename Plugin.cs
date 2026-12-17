@@ -8,9 +8,9 @@ namespace BD2CutsceneViewer
     {
         private void Awake()
         {
-            var hotkey = Config.Bind("Cutscene", "MenuHotkey", KeyCode.F9, "The hotkey to show or hide the cutscene viewer menu.");
-            var costumeId = Config.Bind("Cutscene", "CostumeId", 0, "Last selected costume ID.");
-            var debug = Config.Bind("Cutscene", "Debug", false, "Show the manual costume ID input in the cutscene menu.");
+            var hotkey = Config.Bind("Cutscene", "MenuHotkey", KeyCode.F9, "打开或关闭技能动画菜单的快捷键。");
+            var costumeId = Config.Bind("Cutscene", "CostumeId", 0, "上次选择的服装 ID。");
+            var debug = Config.Bind("Cutscene", "Debug", false, "在技能动画菜单中显示服装 ID 输入框。");
 
             var host = new GameObject("BD2CutsceneViewer.Menu");
             DontDestroyOnLoad(host);

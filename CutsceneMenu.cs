@@ -45,12 +45,12 @@ namespace BD2CutsceneViewer
                 if (skipped > 0)
                     logger.LogWarning($"Skipped {skipped} invalid costume entries in {manifestPath}.");
                 if (costumes.Count == 0)
-                    manifestMessage = "No costume entries found in cutscene_costumes.json.";
+                    manifestMessage = "服装清单 cutscene_costumes.json 中没有可用的服装记录。";
                 logger.LogInfo($"Loaded {costumes.Count} costumes from {manifestPath}");
             }
             catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException || ex is JsonException)
             {
-                manifestMessage = WithLogPath("Could not load cutscene_costumes.json.");
+                manifestMessage = WithLogPath("无法读取服装清单 cutscene_costumes.json。");
                 logger.LogWarning($"Could not load {manifestPath}: {ex.Message}");
             }
         }
@@ -109,8 +109,8 @@ namespace BD2CutsceneViewer
 
             GUILayout.Space(6f);
             if (bridge != null)
-                GUILayout.Label($"Record saves after one loop. Press {hotkey.Value} while recording to save early.", labelStyle);
-            GUILayout.Label($"Menu hotkey: {hotkey.Value}", labelStyle);
+                GUILayout.Label($"末段循环播放一轮后自动保存录像。录制时按 {hotkey.Value} 可提前保存。", labelStyle);
+            GUILayout.Label($"菜单快捷键：{hotkey.Value}", labelStyle);
             GUI.DragWindow(new Rect(0, 0, menuRect.width, 38f));
         }
 
@@ -123,7 +123,7 @@ namespace BD2CutsceneViewer
                 return;
             }
 
-            GUILayout.Label("Search", labelStyle);
+            GUILayout.Label("搜索", labelStyle);
             string newSearchText = GUILayout.TextField(searchText, fieldStyle);
             if (searchText != newSearchText)
             {
@@ -140,11 +140,11 @@ namespace BD2CutsceneViewer
                     hasMatches = true;
                     GUILayout.BeginHorizontal();
                     GUILayout.Label($"{costume.Id}  {costume.Character} - {costume.Name}", labelStyle, GUILayout.ExpandWidth(true));
-                    if (GUILayout.Button("Open", buttonStyle, GUILayout.Width(80f)))
+                    if (GUILayout.Button("播放", buttonStyle, GUILayout.Width(80f)))
                     {
                         SelectCostume(costume.Id);
                     }
-                    if (GUILayout.Button("Record", buttonStyle, GUILayout.Width(72f)))
+                    if (GUILayout.Button("录制", buttonStyle, GUILayout.Width(72f)))
                     {
                         RequestRecording(costume.Id);
                     }
@@ -152,17 +152,17 @@ namespace BD2CutsceneViewer
                 }
             }
             if (!hasMatches)
-                GUILayout.Label("No matching costumes.", labelStyle);
+                GUILayout.Label("未找到匹配的服装。", labelStyle);
             GUILayout.EndScrollView();
         }
 
         private void DrawManualInput()
         {
             GUILayout.Space(10f);
-            GUILayout.Label("Manual Costume ID", labelStyle);
+            GUILayout.Label("手动输入服装 ID", labelStyle);
             GUILayout.BeginHorizontal();
             inputText = GUILayout.TextField(inputText, fieldStyle);
-            if (GUILayout.Button("Open", buttonStyle, GUILayout.Width(80f)))
+            if (GUILayout.Button("播放", buttonStyle, GUILayout.Width(80f)))
             {
                 if (int.TryParse(inputText, out int costumeId) && costumeId > 0)
                 {
@@ -214,7 +214,7 @@ namespace BD2CutsceneViewer
 
         private void ReportPlaybackFailure(int id, string details)
         {
-            string message = $"Could not open the cutscene for costume {id}.";
+            string message = $"无法播放服装 {id} 的技能动画。";
             playbackMessage = WithLogPath(message);
             logger.LogError($"{message} {details}");
         }
@@ -222,7 +222,7 @@ namespace BD2CutsceneViewer
         private static string WithLogPath(string message)
         {
             string path = Path.Combine(BepInEx.Paths.BepInExRootPath, "LogOutput.log");
-            return $"{message}\nOpen this log file for details: {path}";
+            return $"{message}\n详情请查看日志：{path}";
         }
 
         private void OnDestroy()

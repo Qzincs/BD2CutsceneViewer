@@ -126,11 +126,11 @@ namespace BD2CutsceneViewer
                 string message = errors.GetAwaiter().GetResult();
                 if (discard) return;
                 if (encoder.ExitCode != 0)
-                    throw new IOException($"FFmpeg exited with code {encoder.ExitCode}. {message}");
-                if (written == 0) throw new IOException("No frames were captured.");
+                    throw new IOException($"FFmpeg 编码失败（退出码 {encoder.ExitCode}）：{message}");
+                if (written == 0) throw new IOException("未捕获到视频帧。");
                 videoReady = true;
                 audio.Finish();
-                if (!audio.HasAudio) throw new IOException("FMOD supplied no samples.");
+                if (!audio.HasAudio) throw new IOException("未从 FMOD 获取到音频采样。");
                 string combined = Path.ChangeExtension(OutputPath, ".partial.mp4");
                 try
                 {
@@ -146,7 +146,7 @@ namespace BD2CutsceneViewer
                     {
                         string error = mux.StandardError.ReadToEnd();
                         mux.WaitForExit();
-                        if (mux.ExitCode != 0) throw new IOException("Could not add game audio: " + error);
+                        if (mux.ExitCode != 0) throw new IOException("无法将游戏音频合入视频：" + error);
                     }
                     File.Move(combined, OutputPath);
                 }
@@ -159,7 +159,7 @@ namespace BD2CutsceneViewer
             {
                 string fallback = Path.ChangeExtension(OutputPath, ".video-only.mp4");
                 File.Move(temporary, fallback);
-                throw new IOException($"Audio export failed. Video saved to {fallback}. {ex.Message}", ex);
+                throw new IOException($"音频导出失败：{ex.Message}\n无声视频已保存至 {fallback}", ex);
             }
             finally
             {

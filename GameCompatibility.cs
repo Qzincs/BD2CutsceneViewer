@@ -11,7 +11,7 @@ namespace BD2CutsceneViewer
     internal static class GameCompatibility
     {
         internal const string IncompatibleVersionMessage =
-            "Incompatible game version. Check for a plugin update on GitHub.\n" +
+            "当前游戏版本与插件不兼容，请前往 GitHub 查看是否有新版插件。\n" +
             "https://github.com/Qzincs/BD2CutsceneViewer/releases";
 
         internal static GameCutsceneBridge Bind(ManualLogSource logger)

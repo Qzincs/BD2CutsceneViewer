@@ -148,7 +148,7 @@ namespace BD2CutsceneViewer
 
         private static void Check(RESULT result)
         {
-            if (result != RESULT.OK) throw new IOException("FMOD capture: " + result);
+            if (result != RESULT.OK) throw new IOException("FMOD 音频采集失败：" + result);
         }
 
         private sealed class Packet
