@@ -255,6 +255,11 @@
     "costumeName": "幸运比基尼"
   },
   {
+    "id": 3393,
+    "charName": "内布利斯",
+    "costumeName": "缱绻旧忆"
+  },
+  {
     "id": 3401,
     "charName": "墨菲亚",
     "costumeName": "海滨度假"
@@ -543,6 +548,11 @@
     "id": 60706,
     "charName": "拉菲娜",
     "costumeName": "游戏社"
+  },
+  {
+    "id": 60707,
+    "charName": "拉菲娜",
+    "costumeName": "巡逻战甲"
   },
   {
     "id": 60801,
